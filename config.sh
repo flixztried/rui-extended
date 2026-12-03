@@ -21,4 +21,5 @@ export THERMAL_CPU_C=85
 export THERMAL_SKIN_C=45
 
 # Set to 1 only AFTER Smali patch is verified bootable
+export REBUILD="system odm"   # vendor/my_product stay stock: no policy files there
 export ENABLE_DEBLOAT=0

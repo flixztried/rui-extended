@@ -1,27 +1,26 @@
-
-# ===== RUI Extended 1.0 =====
-ro.rui_extended.version=1.0
-
+# --- SurfaceFlinger: 90 Hz pacing, kill backpressure ---
 debug.sf.disable_backpressure=1
 debug.sf.latch_unsignaled=1
+debug.sf.auto_latch_unsignaled=1
 debug.sf.early.app.duration=11111111
 debug.sf.early.sf.duration=11111111
 debug.sf.earlyGl.app.duration=11111111
 debug.sf.earlyGl.sf.duration=11111111
 debug.sf.late.app.duration=11111111
 debug.sf.late.sf.duration=11111111
+debug.sf.frame_rate_multiple_threshold=90
 
-ro.hwui.render_ahead=20
+# --- HWUI / rendering ---
 ro.hwui.use_hint_manager=true
-debug.hwui.renderer=skiavk
+ro.hwui.render_ahead=20
 debug.graphics.game_default_frame_rate.disabled=true
 
-ro.lmk.psi_partial_stall_ms=50
-ro.lmk.psi_complete_stall_ms=400
-ro.lmk.low=0
-ro.lmk.medium=200
-ro.lmk.critical=100
-ro.lmk.kill_heaviest_task=true
-ro.lmk.thrashing_limit=30
-ro.lmk.swap_util_max=80
+# --- Touch ---
+ro.input.touch_blocking_period=0
 
+# --- Process freezer (kernel-side, no app killing) ---
+persist.device_config.activity_manager_native_boot.use_freezer=true
+
+# --- ART: don't burn first-boot on full AOT, run verify then speed-profile ---
+pm.dexopt.first-boot=verify
+pm.dexopt.boot=verify
