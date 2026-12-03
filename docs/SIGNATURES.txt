@@ -1,0 +1,93 @@
+# RUI Extended — framework signature report
+# Generated: Thursday 03 December 2026 03:50:53 PM IST
+
+## Thermal status getters (oplus-framework)
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/util/OplusHoraeThermalHelper.smali:1670:.method public whitelist getThermalStatus()I
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/util/OplusHoraeThermalHelper.smali:1799:    const-string v6, "getThermalStatus has Exception : "
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/android/internal/os/OplusThermalStatsHelper.smali:852:    invoke-virtual {v3}, Lcom/oplus/util/OplusHoraeThermalHelper;->getThermalStatus()I
+
+## HANS freezer (oplus-services)
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/abnormal/OplusAbnormalCpuManager.smali:1822:    invoke-virtual {v4, v3, v5, v1}, Lcom/android/server/hans/OplusHansImportance;->isImportantPkg(Lcom/android/server/hans/OplusHansPackage;ILcom/android/server/hans/OplusHansImportance$DynamicImportantAppList;)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/HansL10Restriction.smali:2:.super Lcom/android/server/hans/OplusHansRestriction;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/HansL10Restriction.smali:3:.source "OplusHansRestriction.java"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/HansL10Restriction.smali:12:    invoke-direct {p0, p1}, Lcom/android/server/hans/OplusHansRestriction;-><init>(I)V
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansImportance.smali:1439:.method public isImportantPkg(Lcom/android/server/hans/OplusHansPackage;ILcom/android/server/hans/OplusHansImportance$DynamicImportantAppList;)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansImportance.smali:1453:.method public isImportantPkg(Lcom/android/server/hans/OplusHansPackage;ILjava/util/List;Ljava/util/List;)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansImportance.smali:1536:    invoke-virtual {p0, p1, p2, v0, v1}, Lcom/android/server/hans/OplusHansImportance;->isImportantPkg(Lcom/android/server/hans/OplusHansPackage;ILjava/util/List;Ljava/util/List;)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1:.class public Lcom/android/server/hans/OplusHansRestriction;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:3:.source "OplusHansRestriction.java"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:75:    iput v0, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:78:    iput p1, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:84:.method public static createRestriction(II)Lcom/android/server/hans/OplusHansRestriction;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:284:    iget v0, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:291:    invoke-virtual/range {p0 .. p5}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedActivityPolicy(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:468:    iget v0, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:475:    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedAlarmPolicy(Ljava/lang/String;ILjava/lang/String;I)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:739:    iget v0, v5, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:766:    invoke-virtual/range {v0 .. v7}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedBinderPolicy(IIILjava/lang/String;Ljava/lang/String;IZ)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1075:    iget v0, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1082:    invoke-virtual/range {p0 .. p7}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedBroadcastPolicy(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;ZI)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1246:    iget v0, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1253:    invoke-virtual/range {p0 .. p5}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedJobPolicy(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1436:    iget v7, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1443:    invoke-virtual/range {p0 .. p6}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedProviderPolicy(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1737:    iget v0, v5, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1762:    invoke-virtual/range {v0 .. v7}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedServicePolicy(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;ZI)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1931:    iget v0, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:1938:    invoke-virtual {p0, p1, p2, p3}, Lcom/android/server/hans/OplusHansRestriction;->isBlockedSyncPolicy(ILjava/lang/String;I)Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/OplusHansRestriction.smali:2339:    iput p1, p0, Lcom/android/server/hans/OplusHansRestriction;->mFlags:I
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:1:.class public Lcom/android/server/hans/freeze/HansCGroup;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:3:.source "HansCGroup.java"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:9:        Lcom/android/server/hans/freeze/HansCGroup$UFV2;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:23:.field private static volatile sInstance:Lcom/android/server/hans/freeze/HansCGroup;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:41:    sput-object v0, Lcom/android/server/hans/freeze/HansCGroup;->sInstance:Lcom/android/server/hans/freeze/HansCGroup;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:55:    iput-object v0, p0, Lcom/android/server/hans/freeze/HansCGroup;->mFrozenFile:Ljava/io/File;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:58:    iput-object v0, p0, Lcom/android/server/hans/freeze/HansCGroup;->mThawFile:Ljava/io/File;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:63:    iput-boolean v0, p0, Lcom/android/server/hans/freeze/HansCGroup;->mDevFilePermission:Z
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:72:    iput-object v0, p0, Lcom/android/server/hans/freeze/HansCGroup;->mFrozenFile:Ljava/io/File;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:81:    iput-object v0, p0, Lcom/android/server/hans/freeze/HansCGroup;->mThawFile:Ljava/io/File;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/hans/freeze/HansCGroup.smali:84:    iget-object v0, p0, Lcom/android/server/hans/freeze/HansCGroup;->mFrozenFile:Ljava/io/File;
+
+## Frame rate constants (0x3c = 60)
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/aiunit/aon/AonSmartRotation.smali:80:.field private static final blacklist NORMAL_PORTRAIT_BOUNDARY_LEFT:I = 0x3c
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/aiunit/aon/AonSmartRotation.smali:1707:    const/16 v9, 0x3c
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/aiunit/aon/AonSmartRotation.smali:3058:    const/16 v5, 0x3c
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/widget/OplusLoadingView.smali:25:.field private static final blacklist ONE_CYCLE_DURATION:I = 0x3c0
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/widget/OplusLoadingView.smali:486:    const-wide/16 v1, 0x3c0
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/screenmode/OplusScreenModeConstants.smali:13:.field public static final blacklist RATE_VAL_60:I = 0x3c
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:40:        0x3c04b5dd    # 0.0081f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:41:        0x3c185f07    # 0.0093f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:42:        0x3c2dab9f    # 0.0106f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:43:        0x3c449ba6    # 0.012f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:44:        0x3c5d2f1b    # 0.0135f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:45:        0x3c7765fe    # 0.0151f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:46:        0x3c88ce70    # 0.0167f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:47:        0x3c96bb99    # 0.0184f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:48:        0x3ca4a8c1    # 0.0201f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:49:        0x3cb43958    # 0.022f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:50:        0x3cc3c9ef    # 0.0239f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:51:        0x3cd42c3d    # 0.0259f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:52:        0x3ce48e8a    # 0.0279f
+/home/dtnszh/rui-extended/work/smali/oplus-framework/com/oplus/animation/FastOutLinearInInterpolator.smali:53:        0x3cf5c28f    # 0.03f
+
+## OplusPerformance classes
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:1:.class public Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:3:.source "OplusPerformanceService.java"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:6:.implements Lcom/android/server/performance/IOplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:12:.field private static final TAG:Ljava/lang/String; = "OplusPerformanceService"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:14:.field private static sInstance:Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:31:    iput-object v0, p0, Lcom/android/server/performance/OplusPerformanceService;->mSensorManager:Landroid/hardware/SensorManager;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:37:.method public static getInstance()Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:41:    sget-object v0, Lcom/android/server/performance/OplusPerformanceService;->sInstance:Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:46:    new-instance v0, Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:48:    invoke-direct {v0}, Lcom/android/server/performance/OplusPerformanceService;-><init>()V
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:50:    sput-object v0, Lcom/android/server/performance/OplusPerformanceService;->sInstance:Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:54:    sget-object v0, Lcom/android/server/performance/OplusPerformanceService;->sInstance:Lcom/android/server/performance/OplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:159:    const-string v4, "OplusPerformanceService"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:176:    iget-object v0, p0, Lcom/android/server/performance/OplusPerformanceService;->mSensorManager:Landroid/hardware/SensorManager;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:189:    iput-object v0, p0, Lcom/android/server/performance/OplusPerformanceService;->mSensorManager:Landroid/hardware/SensorManager;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:193:    iget-object v0, p0, Lcom/android/server/performance/OplusPerformanceService;->mSensorManager:Landroid/hardware/SensorManager;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:205:    iget-object v1, p0, Lcom/android/server/performance/OplusPerformanceService;->mSensorManager:Landroid/hardware/SensorManager;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/performance/OplusPerformanceService.smali:242:    const-string v2, "OplusPerformanceService"
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/OplusServiceFactoryImpl.smali:3633:.method private varargs getOplusPerformanceService([Ljava/lang/Object;)Lcom/android/server/performance/IOplusPerformanceService;
+/home/dtnszh/rui-extended/work/smali/oplus-services/com/android/server/OplusServiceFactoryImpl.smali:3638:    invoke-static {}, Lcom/android/server/performance/OplusPerformanceService;->getInstance()Lcom/android/server/performance/OplusPerformanceService;
