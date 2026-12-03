@@ -25,7 +25,3 @@ ro.lmk.kill_heaviest_task=true
 ro.lmk.thrashing_limit=30
 ro.lmk.swap_util_max=80
 
-vm.swappiness=60
-vm.vfs_cache_pressure=200
-vm.dirty_ratio=20
-vm.dirty_background_ratio=5

@@ -1,12 +1,4 @@
 #!/system/bin/sh
-for z in /sys/devices/virtual/thermal/tz-by-name/*; do
-    [ -e "$z" ] || continue
-    name=$(basename "$z")
-    case "$name" in
-        *cpu*|*gpu*|*tsens*) [ -w "$z/emul_temp" ] && echo 85000 > "$z/emul_temp" ;;
-        *skin*)              [ -w "$z/emul_temp" ] && echo 45000 > "$z/emul_temp" ;;
-    esac
-done
 for gov in /sys/devices/system/cpu/cpufreq/policy*/schedutil; do
     [ -d "$gov" ] || continue
     echo 500  > "$gov/up_rate_limit_us"
