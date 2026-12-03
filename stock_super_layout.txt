@@ -1,0 +1,133 @@
+Slot 0:
+Metadata version: 10.0
+Metadata size: 1428 bytes
+Metadata max size: 65536 bytes
+Metadata slot count: 2
+Header flags: none
+Partition table:
+------------------------
+  Name: vendor
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 723663 linear super 2048
+------------------------
+  Name: system
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 1263183 linear super 727040
+------------------------
+  Name: product
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 26839 linear super 1990656
+------------------------
+  Name: odm
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 1620879 linear super 2019328
+------------------------
+  Name: my_engineering
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 679 linear super 3641344
+------------------------
+  Name: system_ext
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 1774431 linear super 3643392
+------------------------
+  Name: my_product
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 424719 linear super 5419008
+------------------------
+  Name: my_stock
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 1799119 linear super 5844992
+------------------------
+  Name: my_heytap
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 1435103 linear super 7645184
+------------------------
+  Name: my_company
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 679 linear super 9080832
+------------------------
+  Name: my_carrier
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 679 linear super 9082880
+------------------------
+  Name: my_region
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 5591 linear super 9084928
+------------------------
+  Name: my_preload
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 134527 linear super 9091072
+------------------------
+  Name: my_bigball
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 2381247 linear super 9226240
+------------------------
+  Name: my_manifest
+  Group: qti_dynamic_partitions
+  Attributes: readonly
+  Extents:
+    0 .. 807 linear super 11608064
+------------------------
+Super partition layout:
+------------------------
+super: 2048 .. 725712: vendor (723664 sectors)
+super: 727040 .. 1990224: system (1263184 sectors)
+super: 1990656 .. 2017496: product (26840 sectors)
+super: 2019328 .. 3640208: odm (1620880 sectors)
+super: 3641344 .. 3642024: my_engineering (680 sectors)
+super: 3643392 .. 5417824: system_ext (1774432 sectors)
+super: 5419008 .. 5843728: my_product (424720 sectors)
+super: 5844992 .. 7644112: my_stock (1799120 sectors)
+super: 7645184 .. 9080288: my_heytap (1435104 sectors)
+super: 9080832 .. 9081512: my_company (680 sectors)
+super: 9082880 .. 9083560: my_carrier (680 sectors)
+super: 9084928 .. 9090520: my_region (5592 sectors)
+super: 9091072 .. 9225600: my_preload (134528 sectors)
+super: 9226240 .. 11607488: my_bigball (2381248 sectors)
+super: 11608064 .. 11608872: my_manifest (808 sectors)
+------------------------
+Block device table:
+------------------------
+  Partition name: super
+  First sector: 2048
+  Size: 8476688384 bytes
+  Flags: none
+------------------------
+Group table:
+------------------------
+  Name: default
+  Maximum size: 0 bytes
+  Flags: none
+------------------------
+  Name: qti_dynamic_partitions
+  Maximum size: 8472494080 bytes
+  Flags: none
+------------------------
